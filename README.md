@@ -19,7 +19,7 @@ That app is signed and notarized with Apple. The first time, macOS may still ask
 If you prefer Terminal:
 
 ```bash
-cd ~/YouTube-Transcript-Scraper
+cd ~/mike-os/builds/youtube-scraper
 ./start.sh
 ```
 
